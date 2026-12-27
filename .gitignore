@@ -1,9 +1,8 @@
 # Dependências
 node_modules/
 
-# Modelos 3D originais baixados (~479 MB). Só servem para `npm run modelos`.
-# Podem ser baixados de novo com scripts/baixar-pecas.py e afins.
-modelos-originais/
+# Nota: modelos-originais/ (~479 MB) é versionado de propósito, para que
+# `npm run modelos` funcione em qualquer clone.
 
 # Arquivos do sistema e do editor
 .DS_Store
