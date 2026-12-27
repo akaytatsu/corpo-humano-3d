@@ -2,6 +2,8 @@
 
 Apresentação interativa para o 8º ano. Tudo está em um arquivo só: **`corpo-humano.html`**.
 
+**Abrir no navegador:** https://akaytatsu.github.io/corpo-humano-3d/
+
 ## Como usar
 1. Dê dois cliques em `corpo-humano.html`. Funciona sem internet, no Chrome, Edge ou Firefox atualizados.
 2. Para levar à escola, copie só esse arquivo para um pen drive.
