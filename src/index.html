@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corpo Humano 3D · 8º ano</title>
+<style>/*CSS*/</style>
+</head>
+<body data-tela="carregando">
+<canvas id="tela" aria-label="Modelo 3D do corpo humano. Use a lista de órgãos para navegar pelo teclado."></canvas>
+<svg id="linhas" aria-hidden="true"></svg>
+<div id="rotulos"></div>
+<div id="dica" role="status"></div>
+
+<section id="abertura">
+  <h1>Corpo<br>Humano</h1>
+  <p>Gire, abra e veja por dentro como cada órgão trabalha.</p>
+  <button id="comecar" class="primario" disabled>Preparando o corpo…</button>
+</section>
+
+<header id="topo">
+  <button id="voltar" class="bt">← Voltar</button>
+  <strong id="titulo">Corpo Humano</strong>
+  <span class="cresce"></span>
+  <div id="menu-viagens" class="grupo"></div>
+  <button id="bt-lista" class="bt">Órgãos</button>
+  <button id="bt-ajustes" class="bt">Ajustes</button>
+</header>
+
+<nav id="sistemas" aria-label="Sistemas do corpo"></nav>
+
+<footer id="base">
+  <div id="camadas" class="segmento" role="group" aria-label="Camadas do corpo"></div>
+  <div id="ferramentas"></div>
+  <div id="vital"><label for="bpm"><span id="bpm-txt"></span></label><input id="bpm" type="range" min="60" max="160" step="1" value="72" aria-label="Batimentos por minuto"><button id="bt-som" class="bt"></button></div>
+</footer>
+
+<aside id="painel" aria-live="polite"></aside>
+<section id="passo" aria-live="polite"></section>
+<dialog id="lista"></dialog>
+<dialog id="ajustes"></dialog>
+
+<script type="application/json" id="manifesto">/*MANIFESTO*/</script>
+<!--PACOTES-->
+<script>/*JS*/</script>
+</body>
+</html>
